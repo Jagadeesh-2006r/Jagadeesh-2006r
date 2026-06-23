@@ -114,8 +114,8 @@ Real-time moderation platform that detects toxic text, NSFW images, and unsafe v
 ## 📫 Connect With Me
 
 * LinkedIn: www.linkedin.com/in/jagadeesh-r-b2b965327
-* GitHub: [https://github.com/YOUR_USERNAME](https://github.com/Jagadeesh-2006r)
-* Email: mailto:jagadeesh7904r@gmail.com
+* GitHub: https://github.com/Jagadeesh-2006r
+* Email: jagadeesh7904r@gmail.com
 
 ---
 
