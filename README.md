@@ -1,6 +1,6 @@
 # Hi 👋, I'm Jagadeesh R
 
-### 🚀 Full Stack Developer | MERN Stack Enthusiast
+### 🚀 Full Stack Developer 
 
 Aspiring Software Developer and IT undergraduate with a strong foundation in Java, Data Structures & Algorithms, MERN Stack, and Database Management Systems. Experienced in developing scalable web applications and solving real-world problems through technology. Passionate about continuous learning, innovation, and building user-centric digital solutions. Seeking opportunities to contribute technical expertise while expanding my professional experience in software development and emerging technologies.
 
